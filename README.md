@@ -75,6 +75,7 @@ The server will run locally at http://127.0.0.1:5000.
 
 5. Launch the Frontend
 
+
 Open loan-approval-app.html in Chrome or any modern web browser while app.py is running in the background.
 
 📝 Important Notes
